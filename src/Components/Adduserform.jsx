@@ -1,7 +1,7 @@
 import React from 'react'
 
 import{useForm} from 'react-hook-form'
-const Adduserform = ({setUser, setToggle}) => {
+const Adduserform = ({setUser,setToggle}) => {
 let {register,
   handleSubmit,
    reset,
@@ -9,11 +9,11 @@ let {register,
  
   let handleFormSubmit=(data)=>{
     setUser((prev)=>[...prev,data])
-     setToggle(false)
     reset()
+    setToggle(false)
   }
 
-  console.log("errors->",errors)
+
   return (
     <div className='h-[90%] flex flex-col gap-10 items-center justify-center'>
       <h1 className='text-3xl font-bold'>Add a user</h1>

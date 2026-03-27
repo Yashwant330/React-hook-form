@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Navbar = () => {
+const Navbar = ({setToggle}) => {
   return (
     <div className='h-[10%] bg-gray-700 px-10 flex items-center justify-between'>
       <div className='h-[80%]'>
@@ -12,7 +12,9 @@ const Navbar = () => {
         <p>CONTACT</p>
       </div>
       <div>
-        <button className='border px-5 px-3 cursor-pointer text-xl rounded-3xl bg-blu'>Add User</button>
+        <button onClick={()=>setToggle(prev=> !prev)}
+
+         className='border px-5 px-3 cursor-pointer text-xl rounded-3xl bg-blu'>Add User </button>
       </div>
     </div>
   )
